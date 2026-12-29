@@ -9,7 +9,7 @@
 
 ## Tech stack
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv,docker,postgres,fastapi,git,linux" alt="Python, PyTorch, scikit-learn, OpenCV, Docker, PostgreSQL, FastAPI, Git, Linux">
+<img src="./assets/tech-stack.svg" alt="Python, LangChain, Docker, PostgreSQL, FastAPI, Git, Linux">
 
 ## Contact
 
