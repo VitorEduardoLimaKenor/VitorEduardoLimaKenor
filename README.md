@@ -1,4 +1,4 @@
-# Hi! I'm Vitor 👋
+# Hi! I'm Vitor Kenor 👋
 
 ## About me
 
