@@ -1,7 +1,5 @@
 # Hi! I'm Vitor Kenor 👋
 
-## About me
-
 - 🎓 B.Sc. in Computer Science (UTFPR)
 - 💼 AI Engineer at BigLink
 - 🔭 Member of LAMIA, UTFPR's AI lab
